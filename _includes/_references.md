@@ -164,3 +164,4 @@ Dieser Artikel enthält Links zu Drittanbietern. Der Drittanbieter kann hierbei 
 [Jan Wegener Website]: https://aviscapes.com/ "Jan Wegener Vogel Fotografie Australien"
 [Bahnwelt Darmstadt-Kranichstein]: https://bahnwelt.de/ "Bahnwelt Darmstadt-Kranichstein"
 [Cafe 43]: https://www.cafe43.ge/ "The Artof Pastry"
+[HORIZONTE]: https://www.horizonte-gross-umstadt.de/ "Der Ausrüstungsladen in Groß-Umstadt"
